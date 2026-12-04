@@ -53,7 +53,7 @@ The project description on Upwork records the workflow as retrieving data from G
 
 <img src="{{ '/assets/ai-executive-reporting-workflow.svg' | relative_url }}" alt="Illustrative architecture for the AI executive reporting automation workflow" style="width:100%;height:auto;" />
 
-[View the workflow diagram directly](../assets/ai-executive-reporting-workflow.svg).
+[View the workflow diagram directly]({{ '/assets/ai-executive-reporting-workflow.svg' | relative_url }}).
 
 ## Tools referenced
 
